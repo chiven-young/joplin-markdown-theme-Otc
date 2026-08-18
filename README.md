@@ -1,3 +1,5 @@
+
+
 # joplin-markdown-theme-Otc
 A markdown theme for Joplin, Because it's October, it's called Otc.
 
@@ -13,7 +15,7 @@ Joplin是我很久之前就关注的笔记软件，如今它已经越来越好�
 ![image](https://user-images.githubusercontent.com/30826016/136023251-b1fc8ac8-66f5-4658-8409-25281300e19e.png)
 
 ## 使用方法
-打开Joplin，点开”帮助-打开配置文件目录“，打开的文件夹里有一个userstyle.css文件，里面是空的，是让用户自定义的，将我这个文件替换过去就行。
+打开Joplin，点开”帮助-打开配置文件目录“，打开的文件夹里有一个userstyle.css文件，里面是空的，是让用户自定义的，将本仓库的 userstyle.css 替换过去就行。
 这个文件也可以在”Joplin-首选项-外观-显示高级选项-适用于已渲染markdown的自定义样式表“打开。
 
 刚打开Joplin写了点东西，觉得默认排版不太好看，于是顺手就做了这个主题并创建了这个repository，现在这点修改，我觉得对于markdown来说差不多了，以后有新想法再更新吧。
